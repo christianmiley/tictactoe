@@ -20,7 +20,7 @@
 #
 # Your job is to complete the functions below so the game works correctly.
 #
-# Testing: to test your functions, you can run the file test_ttt_functions.py,
+# Testing: to test your functions, you can run the file ttt_unit_tests.py,
 # which contains a test suite designed to help you test your 4 functions.
 # Note that the test suite may not cover every edge case.
 # ============================================================

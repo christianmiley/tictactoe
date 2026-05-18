@@ -1,0 +1,2 @@
+# This assignment uses only the Python standard library.
+# This file exists for consistency with other assignments in the series.

@@ -6,7 +6,7 @@
 # testing — it will still run and show partial results.
 #
 # Run it with:
-#     python test_ttt_functions.py
+#     python ttt_unit_tests.py
 # ============================================================
 
 from ttt_functions import is_valid_move, place_move, check_winner, is_board_full
